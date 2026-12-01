@@ -94,7 +94,7 @@ ticketSupport is a web-based IT support ticketing system developed as **Project 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-account>/ticketSupport.git
+git clone https://github.com/Polaris6916/ticketSupport_CNIT_KTU-Projet2.git
 cd ticketSupport
 ```
 
